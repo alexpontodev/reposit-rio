@@ -17,7 +17,7 @@ public class CalculadoraImc {
         DecimalFormat decimal = new DecimalFormat("0.00");
         String valorCorreto = decimal.format(imc);
 
-        System.out.println("Seu IMC é: " + valorCorreto);
+        System.out.println("Seu IMC é: " +valorCorreto);
 
         scanner.close();
     }
