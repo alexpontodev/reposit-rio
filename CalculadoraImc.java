@@ -1,5 +1,11 @@
+import java.util.Scanner;
+
 public class CalculadoraImc {
     public static void main(String[] args) {
-        
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Digite seu peso em kg: ");
+        double peso = scanner.nextDouble();
     }
 }
